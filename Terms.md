@@ -136,4 +136,4 @@ By continuing to use the Service after revisions become effective, You agree to 
 
 ## Contact Us
 If you have any questions about these Terms and Conditions, You can contact us:  
-- By email: **jstarappa@yahoo.com**
+- By email: **jstarapps@yahoo.com**
